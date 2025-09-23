@@ -124,7 +124,7 @@ const PreHeader = () => {
             {/* Category Selector */}
             <div className="relative text-xs bg-gray-200 text-black">
               <button
-                className="border px-3 py-3 w-32 text-left"
+                className="border px-3 py-2 w-32 text-left"
                 onClick={() => setShowCatMenu(!showCatMenu)}
               >
                 {selectedCat}

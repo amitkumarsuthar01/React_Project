@@ -4,7 +4,7 @@ import { NavLink } from "react-router-dom";
 
 const Header = () => {
   return (
-    <div className="w-full shadow-md relative pt-14">
+    <div className="w-full shadow-md relative pt-12">
       <div className="bg-[#232f3e] text-white flex items-center px-4 py-2 text-xs">
         {/* Left - All menu */}
         <NavLink className="flex items-center cursor-pointer space-x-2 border border-transparent hover:border-white px-2 py-1 flex-shrink-0">
